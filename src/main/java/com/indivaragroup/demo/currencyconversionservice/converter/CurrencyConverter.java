@@ -13,6 +13,7 @@ public class CurrencyConverter {
     private final RateProperties rateProperties;
 
     public BigDecimal convert(BigDecimal amount, String from, String to) {
+
         String fromUpper = from.trim().toUpperCase();
         String toUpper = to.trim().toUpperCase();
 
